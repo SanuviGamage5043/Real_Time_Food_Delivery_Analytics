@@ -1,0 +1,6 @@
+order_id,customer_id,restaurant_id,order_time,delivery_status,total_amount
+ORD001,C001,R001,2026-12-01 10:30:00,Delivered,1500
+ORD002,C002,R002,2026-12-01 11:00:00,Preparing,2200
+ORD003,C003,R001,2026-12-01 11:15:00,Delivered,1800
+ORD004,C004,R003,2026-12-01 12:00:00,Picked Up,950
+ORD005,C005,R002,2026-12-01 12:30:00,Delivered,1250

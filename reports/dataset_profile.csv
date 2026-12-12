@@ -1,0 +1,23 @@
+column,data_type,missing_values,unique_values
+ID,object,0,38964
+Delivery_person_ID,object,0,1170
+Delivery_person_Age,float64,1019,20
+Delivery_person_Ratings,float64,1055,26
+Restaurant_latitude,float64,0,388
+Restaurant_longitude,float64,0,388
+Delivery_location_latitude,float64,0,4352
+Delivery_location_longitude,float64,0,4352
+Order_Date,object,0,44
+Time_Orderd,object,835,176
+Time_Order_picked,object,0,193
+Weather_conditions,object,0,6
+Road_traffic_density,object,0,4
+Vehicle_condition,int64,0,3
+Type_of_order,object,0,4
+Type_of_vehicle,object,0,3
+multiple_deliveries,float64,0,4
+Festival,object,0,2
+City,object,0,3
+Time_taken (min),int64,0,45
+distance_km,float64,0,4352
+delivery_speed,object,0,3
